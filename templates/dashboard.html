@@ -1,0 +1,118 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Dashboard - MASHAYU AI</title>
+
+    <link rel="stylesheet"
+    href="{{ url_for('static', filename='css/dashboard.css') }}">
+</head>
+
+<body>
+
+<!-- SIDEBAR -->
+
+<div class="sidebar">
+
+    <h1>MASHAYU AI</h1>
+
+    <ul>
+
+        <li><a href="/">🏠 Home</a></li>
+
+        <li><a href="/dashboard">📊 Dashboard</a></li>
+
+        <li><a href="/quiz">🧠 Quiz</a></li>
+
+        <li><a href="/learning">📚 Learning</a></li>
+
+        <li><a href="/progress">📈 Progress</a></li>
+
+        <li><a href="/login">🚪 Logout</a></li>
+
+    </ul>
+
+</div>
+
+<!-- MAIN CONTENT -->
+
+<div class="main-content">
+
+    <!-- HEADER -->
+
+    <div class="dashboard-header">
+
+        <h1>Dashboard</h1>
+
+        <p>
+            Selamat datang di MASHAYU AI Learning Platform 🚀
+        </p>
+
+    </div>
+
+    <!-- CARDS -->
+
+    <div class="card-container">
+
+        <!-- CARD 1 -->
+
+        <div class="card">
+
+            <div class="icon">📚</div>
+
+            <h2>Smart Learning</h2>
+
+            <p>
+                Belajar materi dengan bantuan AI interaktif.
+            </p>
+
+            <a href="/learning" class="btn">
+                Mulai
+            </a>
+
+        </div>
+
+        <!-- CARD 2 -->
+
+        <div class="card">
+
+            <div class="icon">🧠</div>
+
+            <h2>AI Quiz</h2>
+
+            <p>
+                Kerjakan quiz otomatis untuk menguji skill.
+            </p>
+
+            <a href="/quiz" class="btn">
+                Kerjakan
+            </a>
+
+        </div>
+
+        <!-- CARD 3 -->
+
+        <div class="card">
+
+            <div class="icon">📈</div>
+
+            <h2>Progress</h2>
+
+            <p>
+                Pantau perkembangan belajar harianmu.
+            </p>
+
+            <a href="/progress" class="btn">
+                Lihat
+            </a>
+
+        </div>
+
+    </div>
+
+</div>
+
+</body>
+</html>

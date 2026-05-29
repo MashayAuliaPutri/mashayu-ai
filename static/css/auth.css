@@ -1,0 +1,267 @@
+/* =========================
+BODY
+========================= */
+
+*{
+
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+}
+
+body{
+
+    font-family:Arial, sans-serif;
+}
+
+/* =========================
+AUTH BODY
+========================= */
+
+.auth-body{
+
+    min-height:100vh;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+
+    background:linear-gradient(
+        135deg,
+        #7c3aed,
+        #a855f7
+    );
+
+    padding:30px;
+}
+
+/* =========================
+CONTAINER
+========================= */
+
+.auth-container{
+
+    width:100%;
+    max-width:1000px;
+
+    background:white;
+
+    border-radius:30px;
+
+    overflow:hidden;
+
+    display:grid;
+
+    grid-template-columns:1fr 1fr;
+
+    box-shadow:0 15px 40px rgba(0,0,0,0.2);
+}
+
+/* =========================
+LEFT
+========================= */
+
+.auth-left{
+
+    background:linear-gradient(
+        135deg,
+        #7c3aed,
+        #9333ea
+    );
+
+    color:white;
+
+    padding:60px 40px;
+
+    display:flex;
+
+    flex-direction:column;
+
+    justify-content:center;
+
+    align-items:center;
+
+    text-align:center;
+}
+
+/* LOGO */
+
+.auth-left img{
+
+    width:180px;
+
+    margin-bottom:20px;
+}
+
+/* TITLE */
+
+.auth-left h1{
+
+    font-size:45px;
+
+    margin-bottom:20px;
+}
+
+/* TEXT */
+
+.auth-left p{
+
+    font-size:18px;
+
+    line-height:1.8;
+}
+
+/* =========================
+RIGHT
+========================= */
+
+.auth-right{
+
+    padding:60px 50px;
+
+    display:flex;
+
+    justify-content:center;
+
+    align-items:center;
+}
+
+/* BOX */
+
+.auth-box{
+
+    width:100%;
+}
+
+/* TITLE */
+
+.auth-box h2{
+
+    font-size:40px;
+
+    color:#7c3aed;
+
+    margin-bottom:10px;
+}
+
+.auth-box p{
+
+    color:#666;
+
+    margin-bottom:30px;
+}
+
+/* INPUT */
+
+.input-group{
+
+    margin-bottom:25px;
+}
+
+.input-group label{
+
+    display:block;
+
+    margin-bottom:10px;
+
+    color:#333;
+
+    font-weight:bold;
+}
+
+.input-group input{
+
+    width:100%;
+
+    padding:16px;
+
+    border:2px solid #ddd;
+
+    border-radius:15px;
+
+    font-size:16px;
+
+    transition:0.3s;
+}
+
+/* FOCUS */
+
+.input-group input:focus{
+
+    border-color:#7c3aed;
+
+    outline:none;
+}
+
+/* BUTTON */
+
+.login-btn{
+
+    width:100%;
+
+    padding:16px;
+
+    border:none;
+
+    border-radius:15px;
+
+    background:linear-gradient(
+        135deg,
+        #7c3aed,
+        #a855f7
+    );
+
+    color:white;
+
+    font-size:18px;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+/* HOVER */
+
+.login-btn:hover{
+
+    transform:translateY(-3px);
+}
+
+/* REGISTER */
+
+.register-link{
+
+    margin-top:25px;
+
+    text-align:center;
+
+    color:#555;
+}
+
+.register-link a{
+
+    color:#7c3aed;
+
+    text-decoration:none;
+
+    font-weight:bold;
+}
+
+/* =========================
+RESPONSIVE
+========================= */
+
+@media(max-width:900px){
+
+    .auth-container{
+
+        grid-template-columns:1fr;
+    }
+
+    .auth-left{
+
+        display:none;
+    }
+}

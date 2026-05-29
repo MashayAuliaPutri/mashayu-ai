@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MASHAYU AI</title>
+
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+
+<body>
+
+<nav class="navbar">
+
+    <div class="logo">
+        MASHAYU AI
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/dashboard">Dashboard</a></li>
+        <li><a href="/quiz">Quiz</a></li>
+        <li><a href="/upload">Upload</a></li>
+        <li><a href="/login">Login</a></li>
+    </ul>
+
+</nav>
+
+<section class="hero">
+
+    <div class="hero-left">
+
+        <h1>
+            Smart Learning With AI
+        </h1>
+
+        <p>
+            Belajar jadi lebih mudah dan menyenangkan
+            menggunakan Artificial Intelligence.
+        </p>
+
+        <a href="/register">
+            <button>Get Started</button>
+        </a>
+
+    </div>
+
+    <div class="hero-right">
+
+        <img src="{{ url_for('static', filename='img/hero.png') }}">
+
+    </div>
+
+</section>
+
+<section class="features">
+
+    <div class="card">
+        <h2>AI Tutor</h2>
+        <p>Belajar bersama AI pintar.</p>
+    </div>
+
+    <div class="card">
+        <h2>Quiz Generator</h2>
+        <p>Generate quiz otomatis.</p>
+    </div>
+
+    <div class="card">
+        <h2>Study Plan</h2>
+        <p>Jadwal belajar otomatis.</p>
+    </div>
+
+</section>
+
+</body>
+</html>

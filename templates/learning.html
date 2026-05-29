@@ -1,0 +1,127 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Smart Learning - MASHAYU AI</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/dashboard.css') }}">
+
+</head>
+
+<body class="learning-body">
+
+    <!-- =========================
+    SIDEBAR
+    ========================= -->
+
+    <div class="sidebar">
+
+        <h1>MASHAYU AI</h1>
+
+        <ul>
+
+            <li>
+                <a href="/">Home</a>
+            </li>
+
+            <li>
+                <a href="/dashboard">Dashboard</a>
+            </li>
+
+            <li>
+                <a href="/quiz">Quiz</a>
+            </li>
+
+        </ul>
+
+    </div>
+
+    <!-- =========================
+    CONTENT
+    ========================= -->
+
+    <div class="main-content">
+
+        <div class="dashboard-header">
+
+            <h1>📚 Smart Learning</h1>
+
+            <p>
+                Pilih materi pembelajaran yang ingin dipelajari.
+            </p>
+
+        </div>
+
+        <!-- LEARNING CARDS -->
+
+        <div class="dashboard-cards">
+
+            <!-- PYTHON -->
+
+            <div class="card">
+
+                <div class="card-icon">🐍</div>
+
+                <h2>Python Dasar</h2>
+
+                <p>
+                    Belajar variabel, print(), input,
+                    percabangan, dan looping.
+                </p>
+
+                <a href="/quiz" class="card-btn">
+                    Mulai Belajar
+                </a>
+
+            </div>
+
+            <!-- HTML -->
+
+            <div class="card">
+
+                <div class="card-icon">🌐</div>
+
+                <h2>HTML & CSS</h2>
+
+                <p>
+                    Pelajari cara membuat website
+                    modern dan responsif.
+                </p>
+
+                <a href="/quiz" class="card-btn">
+                    Mulai Belajar
+                </a>
+
+            </div>
+
+            <!-- AI -->
+
+            <div class="card">
+
+                <div class="card-icon">🤖</div>
+
+                <h2>Artificial Intelligence</h2>
+
+                <p>
+                    Kenali dasar AI dan bagaimana
+                    AI membantu pembelajaran.
+                </p>
+
+                <a href="/quiz" class="card-btn">
+                    Mulai Belajar
+                </a>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

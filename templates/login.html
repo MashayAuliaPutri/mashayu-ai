@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>Login - MASHAYU AI</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/auth.css') }}">
+
+</head>
+
+<body class="auth-body">
+
+    <!-- =========================
+    LOGIN CONTAINER
+    ========================= -->
+
+    <div class="auth-container">
+
+        <!-- LEFT SIDE -->
+
+        <div class="auth-left">
+
+            <img
+                src="{{ url_for('static', filename='img/logo.png') }}"
+                alt="Logo"
+            >
+
+            <h1>MASHAYU AI</h1>
+
+            <p>
+                Smart Learning Platform berbasis AI
+                untuk membantu belajar lebih modern,
+                cepat, dan interaktif.
+            </p>
+
+        </div>
+
+        <!-- RIGHT SIDE -->
+
+        <div class="auth-right">
+
+            <div class="auth-box">
+
+                <h2>Welcome Back 👋</h2>
+
+                <p>
+                    Login untuk melanjutkan belajar
+                </p>
+
+                <!-- FORM -->
+
+                <form action="/login"
+                      method="POST">
+
+                    <!-- EMAIL -->
+
+                    <div class="input-group">
+
+                        <label>Email</label>
+
+                        <input 
+                        type="email"
+                        name="email"
+                        placeholder="mashayuaulia517@gmail.com"
+                        required>
+
+                    </div>
+
+                    <!-- PASSWORD -->
+
+                    <div class="input-group">
+
+                        <label>Password</label>
+
+                        <input 
+                        type="password"
+                        name="password"
+                        placeholder="Mashayu2075"
+                        required>
+
+                    </div>
+
+                    <!-- BUTTON -->
+
+                    <button type="submit"
+                            class="login-btn">
+
+                        Login
+
+                    </button>
+
+                </form>
+
+                <!-- REGISTER -->
+
+                <div class="register-link">
+
+                    Belum punya akun?
+
+                    <a href="/register">
+                        Register
+                    </a>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </div>
+
+</body>
+</html>

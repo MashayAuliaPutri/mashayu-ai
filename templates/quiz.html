@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+
+    <meta charset="UTF-8">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
+
+    <title>AI Quiz - MASHAYU AI</title>
+
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
+
+</head>
+
+<body class="quiz-page">
+
+    <!-- =========================
+    QUIZ CONTAINER
+    ========================= -->
+
+    <section class="quiz-section">
+
+        <div class="quiz-container">
+
+            <!-- HEADER -->
+
+            <div class="quiz-header">
+
+                <h1>🧠 AI Smart Quiz</h1>
+
+                <p>
+                    Jawab pertanyaan di bawah ini
+                    untuk menguji kemampuanmu.
+                </p>
+
+            </div>
+
+            <!-- QUIZ BOX -->
+
+            <div class="quiz-box">
+
+                <!-- QUESTION -->
+
+                <h2 id="question">
+                    Apa fungsi print() di Python?
+                </h2>
+
+                <!-- OPTIONS -->
+
+                <div class="options">
+
+                    <button class="option-btn"
+                            onclick="checkAnswer(this, true)">
+                        Menampilkan Output
+                    </button>
+
+                    <button class="option-btn"
+                            onclick="checkAnswer(this, false)">
+                        Menghapus Data
+                    </button>
+
+                    <button class="option-btn"
+                            onclick="checkAnswer(this, false)">
+                        Menutup Program
+                    </button>
+
+                    <button class="option-btn"
+                            onclick="checkAnswer(this, false)">
+                        Membuat Variabel
+                    </button>
+
+                </div>
+
+                <!-- RESULT -->
+
+                <div id="result"></div>
+
+                <!-- NEXT BUTTON -->
+
+                <button id="nextBtn"
+                        onclick="nextQuestion()">
+                    Soal Berikutnya →
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+    <!-- =========================
+    JAVASCRIPT
+    ========================= -->
+
+    <script>
+
+        let currentQuestion = 0;
+
+        const questions = [
+
+            {
+                question: "Apa fungsi print() di Python?",
+
+                options: [
+                    "Menampilkan Output",
+                    "Menghapus Data",
+                    "Menutup Program",
+                    "Membuat Variabel"
+                ],
+
+                correct: 0
+            },
+
+            {
+                question: "HTML digunakan untuk?",
+
+                options: [
+                    "Membuat Database",
+                    "Mendesain Website",
+                    "Membuat Struktur Website",
+                    "Membuat AI"
+                ],
+
+                correct: 2
+            },
+
+            {
+                question: "CSS digunakan untuk?",
+
+                options: [
+                    "Mengatur Tampilan Website",
+                    "Menghapus Website",
+                    "Membuat Server",
+                    "Membuat Python"
+                ],
+
+                correct: 0
+            }
+
+        ];
+
+        function checkAnswer(button, isCorrect){
+
+            const result =
+                document.getElementById("result");
+
+            const buttons =
+                document.querySelectorAll(".option-btn");
+
+            buttons.forEach(btn => {
+
+                btn.disabled = true;
+            });
+
+            if(isCorrect){
+
+                button.style.background =
+                    "#22c55e";
+
+                result.innerHTML =
+                    "✅ Jawaban Benar!";
+            }
+
+            else{
+
+                button.style.background =
+                    "#ef4444";
+
+                result.innerHTML =
+                    "❌ Jawaban Salah!";
+            }
+
+            document.getElementById("nextBtn")
+                    .style.display = "block";
+        }
+
+        function nextQuestion(){
+
+            currentQuestion++;
+
+            if(currentQuestion >= questions.length){
+
+                document.querySelector(".quiz-box")
+                .innerHTML = `
+
+                    <h1 style="color:#7c3aed;">
+                        🎉 Quiz Selesai
+                    </h1>
+
+                    <p style="margin-top:20px;
+                              font-size:20px;">
+                        Kamu telah menyelesaikan quiz AI.
+                    </p>
+
+                    <a href="/dashboard"
+                       class="finish-btn">
+                        Kembali ke Dashboard
+                    </a>
+
+                `;
+
+                return;
+            }
+
+            loadQuestion();
+        }
+
+        function loadQuestion(){
+
+            const q =
+                questions[currentQuestion];
+
+            document.getElementById("question")
+                    .innerText = q.question;
+
+            const buttons =
+                document.querySelectorAll(".option-btn");
+
+            buttons.forEach((btn, index)=>{
+
+                btn.innerText = q.options[index];
+
+                btn.disabled = false;
+
+                btn.style.background =
+                    "#7c3aed";
+
+                btn.setAttribute(
+                    "onclick",
+                    `checkAnswer(this,
+                    ${index === q.correct})`
+                );
+            });
+
+            document.getElementById("result")
+                    .innerHTML = "";
+
+            document.getElementById("nextBtn")
+                    .style.display = "none";
+        }
+
+    </script>
+
+</body>
+</html>
