@@ -1,0 +1,224 @@
+body {
+    background: linear-gradient(135deg, #10002b, #240046, #3c096c, #5a189a);
+    color: white;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* ================= QUIZ CONTAINER ================= */
+.quiz-container {
+    margin-left: 260px;
+    padding: 50px;
+    max-width: 900px;
+}
+
+/* ================= HEADER ================= */
+.quiz-header {
+    text-align: center;
+    margin-bottom: 40px;
+}
+
+.quiz-header h1 {
+    font-size: 42px;
+    background: linear-gradient(90deg, #ffffff, #c77dff);
+    -webkit-background-clip: text;
+    -webkit-text-fill-color: transparent;
+}
+
+.quiz-header p {
+    opacity: 0.7;
+    margin-top: 8px;
+}
+
+/* ================= QUIZ CARD ================= */
+.quiz-card {
+    background: rgba(255,255,255,0.06);
+    border: 1px solid rgba(157,78,221,0.25);
+    border-radius: 20px;
+    padding: 25px;
+    margin-bottom: 25px;
+    backdrop-filter: blur(12px);
+    transition: 0.3s;
+}
+
+/* hover halus */
+.quiz-card:hover {
+    transform: translateY(-6px);
+    box-shadow: 0 0 30px rgba(157,78,221,0.4);
+}
+
+/* ================= QUESTION ================= */
+.quiz-question {
+    font-size: 18px;
+    font-weight: 600;
+    margin-bottom: 18px;
+}
+
+/* ================= OPTIONS ================= */
+.quiz-options {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+}
+
+/* option box */
+.option {
+    padding: 14px 16px;
+    border-radius: 12px;
+    background: rgba(255,255,255,0.05);
+    border: 1px solid rgba(157,78,221,0.2);
+    cursor: pointer;
+    transition: 0.25s;
+    font-size: 15px;
+}
+
+/* hover lebih halus */
+.option:hover {
+    background: linear-gradient(135deg, #7b2cbf, #9d4edd);
+    transform: translateX(6px);
+    box-shadow: 0 0 18px rgba(157,78,221,0.4);
+}
+
+/* pilihan aktif */
+.option.active {
+    background: linear-gradient(135deg, #5a189a, #9d4edd);
+    border: 1px solid #c77dff;
+}
+
+/* ================= BUTTON ================= */
+.quiz-btn {
+    margin-top: 20px;
+    padding: 12px 28px;
+    border: none;
+    border-radius: 12px;
+    cursor: pointer;
+    background: linear-gradient(135deg, #7b2cbf, #9d4edd);
+    color: white;
+    font-weight: 500;
+    transition: 0.3s;
+    box-shadow: 0 0 18px rgba(157,78,221,0.3);
+}
+
+.quiz-btn:hover {
+    transform: scale(1.05);
+    box-shadow: 0 0 25px rgba(199,125,255,0.6);
+}
+
+/* ================= SCORE ================= */
+.quiz-score {
+    text-align: center;
+    margin-top: 35px;
+    padding: 25px;
+    background: rgba(255,255,255,0.05);
+    border-radius: 18px;
+    border: 1px solid rgba(157,78,221,0.2);
+}
+
+.quiz-score h2 {
+    color: #d0a2ff;
+    margin-bottom: 10px;
+}
+
+.quiz-score h1 {
+    font-size: 40px;
+}
+/* CARD QUIZ */
+
+.quiz-card{
+    background:rgba(255,255,255,0.08);
+    backdrop-filter:blur(20px);
+    border:1px solid rgba(255,255,255,0.1);
+
+    padding:40px;
+    border-radius:25px;
+
+    max-width:900px;
+    margin:auto;
+
+    box-shadow:0 0 40px rgba(168,85,247,0.3);
+}
+
+.quiz-card h2{
+    font-size:38px;
+    margin-bottom:30px;
+    color:white;
+}
+
+/* JAWABAN */
+
+.answers{
+    display:grid;
+    grid-template-columns:1fr 1fr;
+    gap:20px;
+}
+
+.answer-btn{
+    padding:20px;
+    border:none;
+    border-radius:15px;
+
+    background:rgba(255,255,255,0.12);
+    color:white;
+
+    font-size:18px;
+    font-weight:600;
+
+    cursor:pointer;
+
+    transition:0.3s;
+}
+
+.answer-btn:hover{
+    transform:translateY(-5px);
+
+    background:linear-gradient(
+        135deg,
+        #a855f7,
+        #c084fc
+    );
+
+    box-shadow:0 0 25px rgba(192,132,252,0.6);
+}
+
+/* TOMBOL NEXT */
+
+.next-btn{
+    width:100%;
+
+    margin-top:25px;
+
+    padding:18px;
+
+    border:none;
+    border-radius:15px;
+
+    background:linear-gradient(
+        135deg,
+        #a855f7,
+        #c084fc
+    );
+
+    color:white;
+    font-size:18px;
+    font-weight:bold;
+
+    cursor:pointer;
+    transition:0.3s;
+}
+
+.next-btn:hover{
+    transform:scale(1.02);
+}
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    .answers{
+        grid-template-columns:1fr;
+    }
+
+    .quiz-card h2{
+        font-size:28px;
+    }
+
+}

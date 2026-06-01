@@ -1,81 +1,79 @@
 <!DOCTYPE html>
 <html lang="id">
+
 <head>
+
     <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <meta name="viewport"
+          content="width=device-width, initial-scale=1.0">
 
     <title>MASHAYU AI</title>
 
-    <!-- CSS -->
-    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet"
+          href="{{ url_for('static', filename='css/style.css') }}">
 
-    <!-- Google Font -->
-    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
 </head>
 
 <body>
 
     <!-- NAVBAR -->
-    <header class="navbar">
+
+    <nav class="navbar">
 
         <div class="logo">
-            MASHAYU AI
+            🤖 MASHAYU AI
         </div>
 
-        <nav>
-            <ul class="nav-links">
+        <ul>
 
-                <li>
-                    <a href="/">Home</a>
-                </li>
+            <li>
+                <a href="/">Home</a>
+            </li>
 
-                <li>
-                    <a href="/dashboard">Dashboard</a>
-                </li>
+            <li>
+                <a href="#fitur">Fitur</a>
+            </li>
 
-                <li>
-                    <a href="/quiz">Quiz</a>
-                </li>
+            <li>
+                <a href="/login">Login</a>
+            </li>
 
-                <li>
-                    <a href="/upload">Upload</a>
-                </li>
+        </ul>
 
-                <li>
-                    <a href="/login">Login</a>
-                </li>
+    </nav>
 
-            </ul>
-        </nav>
+    <!-- HERO SECTION -->
 
-    </header>
-
-    <!-- HERO -->
     <section class="hero">
 
-        <div class="hero-text">
+        <div class="hero-content">
 
-            <span class="badge">
-                ✨ AI Smart Learning Platform
+            <span class="tag">
+                🚀 AI Learning Platform
             </span>
 
             <h1>
-                Belajar Jadi Lebih Pintar Dengan AI
+                Belajar Lebih Pintar
+                Dengan Artificial Intelligence
             </h1>
 
             <p>
-                MASHAYU AI membantu siswa memahami materi,
-                membuat quiz otomatis, dan meningkatkan pengalaman belajar
-                menjadi lebih interaktif.
+                MASHAYU AI membantu siswa memahami
+                materi, mengerjakan quiz otomatis,
+                dan memantau perkembangan belajar
+                secara modern dan interaktif.
             </p>
 
             <div class="hero-buttons">
 
-                <a href="/quiz" class="btn-primary">
+                <a href="/learning"
+                   class="btn-primary">
                     Mulai Belajar
                 </a>
 
-                <a href="/dashboard" class="btn-secondary">
+                <a href="/dashboard"
+                   class="btn-secondary">
                     Dashboard
                 </a>
 
@@ -86,48 +84,108 @@
         <div class="hero-image">
 
             <img
-                src="{{ url_for('static', filename='img/robot.png') }}"
-                alt="AI Robot"
-            >
+                src="{{ url_for('static', filename='img/robot-ai.png') }}"
+                alt="Robot AI">
 
         </div>
 
     </section>
 
-    <!-- FEATURES -->
-    <section class="features">
+    <!-- FITUR -->
 
-        <h2>Fitur MASHAYU AI</h2>
+    <section id="fitur" class="features">
+
+        <h2>
+            ✨ Fitur Unggulan MASHAYU AI
+        </h2>
 
         <div class="feature-grid">
 
             <div class="feature-card">
-                <h3>🧠 Smart Quiz</h3>
+
+                <div class="icon">📚</div>
+
+                <h3>Smart Learning</h3>
 
                 <p>
-                    Quiz interaktif dengan AI untuk meningkatkan pemahaman.
+                    Belajar dengan materi interaktif
+                    yang dibantu AI.
                 </p>
+
             </div>
 
             <div class="feature-card">
-                <h3>📚 Materi Pintar</h3>
+
+                <div class="icon">🧠</div>
+
+                <h3>AI Quiz</h3>
 
                 <p>
-                    AI membantu menjelaskan materi dengan mudah dipahami.
+                    Kerjakan quiz otomatis untuk
+                    menguji kemampuanmu.
                 </p>
+
             </div>
 
             <div class="feature-card">
-                <h3>📈 Progress Belajar</h3>
+
+                <div class="icon">📈</div>
+
+                <h3>Learning Progress</h3>
 
                 <p>
-                    Pantau perkembangan belajar secara realtime.
+                    Pantau perkembangan belajar
+                    secara realtime.
                 </p>
+
             </div>
 
         </div>
 
     </section>
 
+    <!-- STATISTIK -->
+
+    <section class="stats">
+
+        <div class="stat-box">
+
+            <h2>1000+</h2>
+
+            <p>Siswa Aktif</p>
+
+        </div>
+
+        <div class="stat-box">
+
+            <h2>500+</h2>
+
+            <p>Materi Belajar</p>
+
+        </div>
+
+        <div class="stat-box">
+
+            <h2>95%</h2>
+
+            <p>Kepuasan Pengguna</p>
+
+        </div>
+
+    </section>
+
+    <!-- FOOTER -->
+
+    <footer>
+
+        <h3>MASHAYU AI</h3>
+
+        <p>
+            Smart Learning Platform Powered by AI
+        </p>
+
+    </footer>
+
 </body>
+
 </html>

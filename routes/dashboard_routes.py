@@ -3,6 +3,16 @@ from flask import Blueprint, render_template
 dashboard = Blueprint("dashboard", __name__)
 
 # =========================
+# HOME
+# =========================
+
+@dashboard.route("/")
+def home_page():
+
+    return render_template("index.html")
+
+
+# =========================
 # DASHBOARD
 # =========================
 
@@ -10,6 +20,7 @@ dashboard = Blueprint("dashboard", __name__)
 def dashboard_page():
 
     return render_template("dashboard.html")
+
 
 # =========================
 # SMART LEARNING
@@ -19,6 +30,7 @@ def dashboard_page():
 def learning_page():
 
     return render_template("learning.html")
+
 
 # =========================
 # PROGRESS

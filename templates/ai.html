@@ -1,0 +1,186 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>MASHAYU AI Assistant</title>
+
+    <style>
+
+        body{
+            margin:0;
+            font-family:'Segoe UI',sans-serif;
+
+            background:linear-gradient(
+                135deg,
+                #10002b,
+                #240046,
+                #3c096c,
+                #5a189a
+            );
+
+            min-height:100vh;
+
+            display:flex;
+            justify-content:center;
+            align-items:center;
+        }
+
+        .chat-container{
+
+            width:900px;
+            max-width:95%;
+
+            background:rgba(255,255,255,.08);
+
+            backdrop-filter:blur(15px);
+
+            border-radius:25px;
+
+            padding:30px;
+
+            color:white;
+        }
+
+        h1{
+            text-align:center;
+        }
+
+        .chat-box{
+
+            height:450px;
+
+            overflow-y:auto;
+
+            background:rgba(255,255,255,.05);
+
+            padding:20px;
+
+            border-radius:15px;
+
+            margin-bottom:20px;
+        }
+
+        .user{
+            background:#a855f7;
+            padding:12px;
+            border-radius:10px;
+            margin:10px 0;
+        }
+
+        .ai{
+            background:#312e81;
+            padding:12px;
+            border-radius:10px;
+            margin:10px 0;
+        }
+
+        .input-area{
+            display:flex;
+            gap:10px;
+        }
+
+        input{
+            flex:1;
+            padding:15px;
+            border:none;
+            border-radius:10px;
+        }
+
+        button{
+            padding:15px 25px;
+            border:none;
+            border-radius:10px;
+            background:#a855f7;
+            color:white;
+            cursor:pointer;
+        }
+
+    </style>
+
+</head>
+<body>
+
+<div class="chat-container">
+
+    <h1>🤖 MASHAYU AI Assistant</h1>
+
+    <div class="chat-box" id="chatBox">
+
+        <div class="ai">
+            Halo 👋 Saya MASHAYU AI.
+            Tanyakan materi yang ingin kamu pelajari.
+        </div>
+
+    </div>
+
+    <div class="input-area">
+
+        <input
+        type="text"
+        id="userInput"
+        placeholder="Tulis pertanyaan...">
+
+        <button onclick="sendMessage()">
+            Kirim
+        </button>
+
+    </div>
+
+</div>
+
+<script>
+
+function sendMessage(){
+
+    let input =
+    document.getElementById("userInput");
+
+    let chat =
+    document.getElementById("chatBox");
+
+    let text =
+    input.value;
+
+    if(text === "") return;
+
+    chat.innerHTML +=
+    `<div class="user">${text}</div>`;
+
+    let response = "";
+
+    if(text.toLowerCase().includes("python")){
+
+        response =
+        "Python adalah bahasa pemrograman yang mudah dipelajari dan populer untuk AI.";
+    }
+
+    else if(text.toLowerCase().includes("html")){
+
+        response =
+        "HTML digunakan untuk membuat struktur halaman website.";
+    }
+
+    else if(text.toLowerCase().includes("css")){
+
+        response =
+        "CSS digunakan untuk mengatur tampilan website.";
+    }
+
+    else{
+
+        response =
+        "Maaf, saya belum memahami pertanyaan tersebut.";
+    }
+
+    chat.innerHTML +=
+    `<div class="ai">${response}</div>`;
+
+    input.value = "";
+
+    chat.scrollTop =
+    chat.scrollHeight;
+}
+
+</script>
+
+</body>
+</html>

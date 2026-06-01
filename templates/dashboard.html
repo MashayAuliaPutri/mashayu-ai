@@ -1,5 +1,5 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="id">
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
@@ -21,42 +21,72 @@
     <ul>
 
         <li><a href="/">🏠 Home</a></li>
-
         <li><a href="/dashboard">📊 Dashboard</a></li>
-
-        <li><a href="/quiz">🧠 Quiz</a></li>
-
         <li><a href="/learning">📚 Learning</a></li>
-
+        <li><a href="/quiz">🧠 Quiz</a></li>
         <li><a href="/progress">📈 Progress</a></li>
-
         <li><a href="/login">🚪 Logout</a></li>
 
     </ul>
 
 </div>
 
-<!-- MAIN CONTENT -->
+<!-- MAIN -->
 
 <div class="main-content">
 
-    <!-- HEADER -->
+    <!-- HERO -->
 
-    <div class="dashboard-header">
+    <div class="dashboard-hero">
 
-        <h1>Dashboard</h1>
+        <div class="hero-content">
 
-        <p>
-            Selamat datang di MASHAYU AI Learning Platform 🚀
-        </p>
+            <span class="hero-tag">
+                🚀 AI Learning Platform
+            </span>
+
+            <h1>
+                Selamat Datang <br>
+                di MASHAYU AI
+            </h1>
+
+            <p>
+                Belajar lebih pintar dengan Artificial Intelligence.
+                Kerjakan quiz, pantau progress, dan tingkatkan
+                kemampuan belajar setiap hari.
+            </p>
+
+            <div class="hero-buttons">
+
+                <a href="/learning" class="hero-btn-primary">
+                    Mulai Belajar
+                </a>
+
+                <a href="/quiz" class="hero-btn-secondary">
+                    AI Quiz
+                </a>
+
+            </div>
+
+        </div>
+
+        <div class="hero-image">
+
+            <img
+            src="{{ url_for('static', filename='img/hero.png') }}"
+            alt="AI Robot">
+
+        </div>
 
     </div>
+
+    <h2 class="section-title">
+        ✨ Fitur Utama MASHAYU AI
+    </h2>
 
     <!-- CARDS -->
 
     <div class="card-container">
-
-        <!-- CARD 1 -->
 
         <div class="card">
 
@@ -74,8 +104,6 @@
 
         </div>
 
-        <!-- CARD 2 -->
-
         <div class="card">
 
             <div class="icon">🧠</div>
@@ -83,7 +111,7 @@
             <h2>AI Quiz</h2>
 
             <p>
-                Kerjakan quiz otomatis untuk menguji skill.
+                Kerjakan quiz otomatis dan uji kemampuanmu.
             </p>
 
             <a href="/quiz" class="btn">
@@ -91,8 +119,6 @@
             </a>
 
         </div>
-
-        <!-- CARD 3 -->
 
         <div class="card">
 
@@ -116,3 +142,19 @@
 
 </body>
 </html>
+
+<div class="card">
+
+    <div class="icon">🤖</div>
+
+    <h2>AI Assistant</h2>
+
+    <p>
+        Tanya materi pelajaran langsung ke AI.
+    </p>
+
+    <a href="/ai" class="btn">
+        Mulai Chat
+    </a>
+
+</div>

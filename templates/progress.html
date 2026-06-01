@@ -1,130 +1,189 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-
     <meta charset="UTF-8">
-
-    <meta name="viewport"
-          content="width=device-width, initial-scale=1.0">
-
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Progress - MASHAYU AI</title>
 
-    <link rel="stylesheet"
-          href="{{ url_for('static', filename='css/style.css') }}">
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
 
+    <style>
+        body.progress-page {
+            background: linear-gradient(135deg, #10002b, #240046, #3c096c, #5a189a);
+            color: white;
+            font-family: 'Segoe UI', sans-serif;
+        }
+
+        .progress-container {
+            max-width: 900px;
+            margin: auto;
+            padding: 50px 20px;
+        }
+
+        .progress-header {
+            text-align: center;
+            margin-bottom: 40px;
+        }
+
+        .progress-header h1 {
+            font-size: 40px;
+        }
+
+        .progress-header p {
+            opacity: 0.7;
+            margin-top: 10px;
+        }
+
+        /* CARDS */
+        .progress-cards {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 20px;
+        }
+
+        .progress-card {
+            background: rgba(255,255,255,0.06);
+            border: 1px solid rgba(157,78,221,0.2);
+            border-radius: 18px;
+            padding: 20px;
+            backdrop-filter: blur(10px);
+            transition: 0.3s;
+        }
+
+        .progress-card:hover {
+            transform: translateY(-6px);
+            box-shadow: 0 0 25px rgba(157,78,221,0.5);
+        }
+
+        /* PROGRESS BAR */
+        .progress-bar {
+            width: 100%;
+            height: 10px;
+            background: rgba(255,255,255,0.1);
+            border-radius: 20px;
+            margin-top: 10px;
+            overflow: hidden;
+        }
+
+        .progress-fill {
+            height: 100%;
+            background: linear-gradient(135deg, #7b2cbf, #9d4edd);
+            border-radius: 20px;
+        }
+
+        .progress-percent {
+            margin-top: 8px;
+            font-size: 14px;
+            opacity: 0.8;
+        }
+
+        /* TOTAL SCORE */
+        .total-score {
+            text-align: center;
+            margin-top: 40px;
+            padding: 20px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 15px;
+        }
+
+        .total-score h1 {
+            font-size: 50px;
+            color: #d0a2ff;
+        }
+
+        /* BUTTON */
+        .progress-buttons {
+            text-align: center;
+            margin-top: 30px;
+        }
+
+        .progress-btn {
+            display: inline-block;
+            padding: 12px 25px;
+            background: linear-gradient(135deg, #7b2cbf, #9d4edd);
+            color: white;
+            text-decoration: none;
+            border-radius: 12px;
+            transition: 0.3s;
+        }
+
+        .progress-btn:hover {
+            transform: scale(1.05);
+            box-shadow: 0 0 20px rgba(157,78,221,0.6);
+        }
+
+        /* LEVEL CARD */
+        .level-card {
+            margin-top: 20px;
+            text-align: center;
+            padding: 15px;
+            background: rgba(255,255,255,0.05);
+            border-radius: 15px;
+        }
+    </style>
 </head>
 
 <body class="progress-page">
 
-    <!-- =========================
-    PROGRESS SECTION
-    ========================= -->
+<section class="progress-section">
 
-    <section class="progress-section">
+    <div class="progress-container">
 
-        <div class="progress-container">
+        <!-- HEADER -->
+        <div class="progress-header">
+            <h1>📈 Learning Progress</h1>
+            <p>Pantau perkembangan belajar kamu bersama MASHAYU AI</p>
+        </div>
 
-            <!-- HEADER -->
+        <!-- PROGRESS CARDS -->
+        <div class="progress-cards">
 
-            <div class="progress-header">
-
-                <h1>📈 Learning Progress</h1>
-
-                <p>
-                    Pantau perkembangan belajar kamu
-                    bersama MASHAYU AI.
-                </p>
-
+            <div class="progress-card">
+                <h2>🐍 Python Dasar</h2>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width:80%"></div>
+                </div>
+                <div class="progress-percent">80%</div>
             </div>
 
-            <!-- PROGRESS CARDS -->
-
-            <div class="progress-cards">
-
-                <!-- PYTHON -->
-
-                <div class="progress-card">
-
-                    <h2>🐍 Python Dasar</h2>
-
-                    <p>Progress Belajar</p>
-
-                    <div class="progress-bar">
-
-                        <div class="progress-fill python">
-                            80%
-                        </div>
-
-                    </div>
-
+            <div class="progress-card">
+                <h2>🌐 HTML & CSS</h2>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width:65%"></div>
                 </div>
-
-                <!-- HTML CSS -->
-
-                <div class="progress-card">
-
-                    <h2>🌐 HTML & CSS</h2>
-
-                    <p>Progress Belajar</p>
-
-                    <div class="progress-bar">
-
-                        <div class="progress-fill html">
-                            65%
-                        </div>
-
-                    </div>
-
-                </div>
-
-                <!-- AI -->
-
-                <div class="progress-card">
-
-                    <h2>🤖 Artificial Intelligence</h2>
-
-                    <p>Progress Belajar</p>
-
-                    <div class="progress-bar">
-
-                        <div class="progress-fill ai">
-                            45%
-                        </div>
-
-                    </div>
-
-                </div>
-
+                <div class="progress-percent">65%</div>
             </div>
 
-            <!-- SCORE -->
-
-            <div class="score-box">
-
-                <h2>🏆 Total Score</h2>
-
-                <h1 id="score">190</h1>
-
-                <p>
-                    Terus tingkatkan skill belajarmu 🚀
-                </p>
-
-            </div>
-
-            <!-- BUTTON -->
-
-            <div class="progress-buttons">
-
-                <a href="/dashboard"
-                   class="progress-btn">
-                    ← Kembali Dashboard
-                </a>
-
+            <div class="progress-card">
+                <h2>🤖 Artificial Intelligence</h2>
+                <div class="progress-bar">
+                    <div class="progress-fill" style="width:45%"></div>
+                </div>
+                <div class="progress-percent">45%</div>
             </div>
 
         </div>
 
-    </section>
+        <!-- LEVEL -->
+        <div class="level-card">
+            <h2>🎯 Level Belajar</h2>
+            <p>Intermediate</p>
+        </div>
+
+        <!-- TOTAL SCORE -->
+        <div class="total-score">
+            <h2>🏆 Total Score</h2>
+            <h1>190</h1>
+        </div>
+
+        <!-- BUTTON -->
+        <div class="progress-buttons">
+            <a href="/dashboard" class="progress-btn">← Kembali Dashboard</a>
+        </div>
+
+    </div>
+
+</section>
 
 </body>
 </html>
